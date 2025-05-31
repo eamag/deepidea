@@ -1,0 +1,2 @@
+metaboss mint one --keypair ~/.config/solana/id.json --receiver 3U2stHUVqFwiJVH4TaXaCWTopafttFVpy9ABUD3wagW1 -d tra_metadata.json --rpc https://api.devnet.solana.com
+# Result: https://explorer.solana.com/address/7kV38Ssmy5jkxRSuFw3d3rshEb5JCipYq7FcAKtf18jh?cluster=devnet

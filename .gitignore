@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+
+# Generated analysis results
+# projects/*/*.md
+
+# Downloaded PDFs
+*.pdf
+.ipynb_checkpoints/

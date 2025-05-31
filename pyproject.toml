@@ -1,0 +1,15 @@
+[project]
+name = "deepidea"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "python-dotenv>=1.0.0",
+    "litellm>=1.71.1",
+    "requests>=2.31.0",
+    "pyyaml>=6.0",
+    "jupyterlab>=4.4.3",
+    "futurehouse-client>=0.3.14",
+    "httpx[http2]>=0.28.1",
+]

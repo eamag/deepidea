@@ -1,0 +1,30 @@
+# Core dependencies for the research idea generation workflow
+
+# AI/LLM libraries
+litellm>=1.71.1
+anthropic>=0.40.0
+
+# HTTP client for PDF downloads
+httpx>=0.28.1
+
+# Environment variables
+python-dotenv>=1.1.0
+
+# Data processing
+pandas>=2.2.3
+
+# File and path handling (built-in with Python 3.11+)
+pathlib2>=2.3.7; python_version < "3.4"
+
+# JSON handling (built-in)
+# re (built-in)
+# argparse (built-in)
+# time (built-in)
+
+# Optional dependencies for validation steps
+futurehouse-client>=0.3.14
+
+# Development and testing (optional)
+pytest>=8.0.0
+jupyter>=1.0.0
+ipykernel>=6.29.5 

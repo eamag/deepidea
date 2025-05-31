@@ -1,0 +1,50 @@
+{
+  "name": "TRA: TNIK Aging",
+  "symbol": "TRA",
+  "description": "An early-stage research idea: Allosteric Modulation of TNIK Signaling Networks to Optimize Information Transfer and Enhance Metabolic Efficiency for Anti-Aging Intervention. This TRA serves as a timestamped record on Solana. Document hash (SHA-256 of .md): 3364b8cf9f25...",
+  "seller_fee_basis_points": 500,
+  "uri": "https://arweave.net/eR4wgSnWusIG-xF2BZzsiOwVehQsvfCT8VAUC4NHQ5Y",
+  "external_url": "",
+  "attributes": [
+    {
+      "trait_type": "Document Hash (SHA-256)",
+      "value": "3364b8cf9f2575d078dba2cb1295aea89e6e098d8768b1ba6c2368e0738842f2"
+    },
+    {
+      "trait_type": "Storage Solution",
+      "value": "HASH_ONLY"
+    },
+    {
+      "trait_type": "Storage Pointer",
+      "value": "N/A"
+    },
+    {
+      "trait_type": "Project Name",
+      "value": "tnik_aging"
+    },
+    {
+      "trait_type": "Generation Date",
+      "value": "2025-05-31T14:46:33.018380"
+    },
+    {
+      "trait_type": "Original Idea Title",
+      "value": "Allosteric Modulation of TNIK Signaling Networks to Optimize Information Transfer and Enhance Metabolic Efficiency for Anti-Aging Intervention"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://arweave.net/eR4wgSnWusIG-xF2BZzsiOwVehQsvfCT8VAUC4NHQ5Y",
+        "type": "image/png"
+      }
+    ],
+    "category": "science",
+    "creators": [
+      {
+        "address": "3U2stHUVqFwiJVH4TaXaCWTopafttFVpy9ABUD3wagW1",
+        "verified": true,
+        "share": 100
+      }
+    ]
+  }
+}
