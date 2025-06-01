@@ -490,7 +490,7 @@ describe("tra-bounty", () => {
   // Helper to get Bounty state struct size if not directly available in JS/TS types
   // This is a placeholder; actual size calculation is in state.rs
   class Bounty { 
-      static MAX_SIZE = 1024; // Estimate, use actual from state.rs if possible
+      static MAX_SIZE = 1714; // Estimate, use actual from state.rs if possible
   }
 
 });
