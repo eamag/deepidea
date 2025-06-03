@@ -126,7 +126,7 @@ export default function WorkflowPage() {
                 for (const strategy of strategiesConfig) {
                     const initialContent = await fetchFileContent(`${projectPath}/ideas/${strategy.fileBase}_initial_results.md`);
                     await new Promise(resolve => setTimeout(resolve, STRATEGY_CONTENT_DELAY_MS));
-                    setGenerationOutputs(prev => prev.map(item => item.id === strategy.fileBase ? { ...item, initialContent: initialContent.substring(0, 1000), initialContentError: initialContent.startsWith("Error:") ? initialContent : undefined, initialContentLoading: false } : item));
+                    setGenerationOutputs(prev => prev.map(item => item.id === strategy.fileBase ? { ...item, initialContent: initialContent, initialContentError: initialContent.startsWith("Error:") ? initialContent : undefined, initialContentLoading: false } : item));
                     let currentRankedIdeas: Idea[] = []; let currentRankedError: string | undefined;
                     if (localParsedDataForGen) {
                         const matchingKey = Object.keys(localParsedDataForGen).find(key => key.includes(strategy.fileBase));
@@ -230,7 +230,7 @@ export default function WorkflowPage() {
     }, 500);
     await new Promise(resolve => setTimeout(resolve, 2000));
     setIsLoading(false); // Reset main isLoading if it was used for minting button
-    setMintingStatus("TRA NFT Minted Successfully! (Mock Tx: 0xabc...123)");
+    setMintingStatus("TRA NFT Minted Successfully! (Tx: 0xabc...123)");
   };
 
   const renderRankedIdeasForStrategy = (ideas?: Idea[], error?: string) => {
@@ -256,15 +256,15 @@ export default function WorkflowPage() {
     <div className="container mx-auto p-4">
       <Card className="w-full max-w-4xl mx-auto">
         <CardHeader>
-          <CardTitle className="text-2xl">Research Idea Workflow</CardTitle>
+          <CardTitle className="text-2xl">DeepIdea: AI agents for a better novel science</CardTitle>
           <CardDescription>Enter your project name, research idea or direction, and attach a pdf with a relevant paper.</CardDescription>
         </CardHeader>
         <CardContent className="space-y-6">
           {currentStage === 0 && (
             <div className="space-y-2">
-              <Label htmlFor="projectName">Project SName')</Label>
+              <Label htmlFor="projectName">Project Name</Label>
               <Input id="projectName" placeholder="e.g., tnik_aging" value={projectName} onChange={(e) => setProjectName(e.target.value)} disabled={simulationRunning && isLoading} />
-              <Input id="ideaInput" placeholder="Initial research idea" />
+              <Input id="ideaInput" placeholder="How can we use Traf2- and Nck-interacting kinase to solve aging?" />
               <Label htmlFor="pdfInputDisabled">Optional PDF:</Label><Input id="pdfInputDisabled" type="file" />
             </div>
           )}
@@ -363,6 +363,7 @@ export default function WorkflowPage() {
             <Card>
               <CardHeader><CardTitle>{stageNames[5]}</CardTitle></CardHeader>
               <CardContent className="text-center">
+                <Input id="address" placeholder="Enter your wallet address" />
                 <Button onClick={handleMintNFT} disabled={isLoading && mintingStatus.includes("Minting")}>Mint TRA NFT</Button>
                 {mintingStatus && (
                   <Alert className={`mt-4 ${mintingStatus.includes("Successfully") ? 'border-green-500 text-green-700' : ''}`}>

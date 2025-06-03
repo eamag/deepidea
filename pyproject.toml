@@ -12,4 +12,5 @@ dependencies = [
     "jupyterlab>=4.4.3",
     "futurehouse-client>=0.3.14",
     "httpx[http2]>=0.28.1",
+    "web3>=7.12.0",
 ]
